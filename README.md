@@ -22,6 +22,6 @@ pip install -r requirements.txt
 
 After installing libraries we can run the scripts using :
 ```
-
+python .\1.api_to_sqlite.py
 ```
 
