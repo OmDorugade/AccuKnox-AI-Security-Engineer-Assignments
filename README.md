@@ -20,3 +20,4 @@ Then to run the python files first install libraries from requirements.txt using
 pip install -r requirements.txt
 ```
 
+After installing libraries we can run the scripts using :
