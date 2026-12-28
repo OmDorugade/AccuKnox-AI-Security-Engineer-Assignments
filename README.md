@@ -6,6 +6,8 @@ First create a virtual environment for this project so that this projects librar
 To activate the environment use :
 ```.\.myenv\Scripts\Activate.ps1```
 
+Check if pip is updated to latest version :
+python.exe -m pip install --upgrade pip
 
 To run the files first install libraries from requirements.txt using :
 
