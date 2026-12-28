@@ -6,7 +6,8 @@ python -m venv .myenv
 ```
 
 To activate the environment use :
-```.\.myenv\Scripts\Activate.ps1```
+```
+.\.myenv\Scripts\Activate.ps1```
 
 Check if pip is updated to latest version :
 python.exe -m pip install --upgrade pip
