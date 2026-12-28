@@ -13,7 +13,7 @@ To activate the environment use :
 Check if pip is updated to latest version :
 ```
 python.exe -m pip install --upgrade pip
-
+```
 To run the files first install libraries from requirements.txt using :
 
 ```pip install -r requirements.txt```
